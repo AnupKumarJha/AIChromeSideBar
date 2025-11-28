@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Custom CSS Variables for theming */
+:root {
+  --sidebar-bg: #1a1b26;
+  --sidebar-surface: #24283b;
+  --sidebar-border: #414868;
+  --sidebar-text: #c0caf5;
+  --sidebar-text-muted: #565f89;
+  --sidebar-accent: #7aa2f7;
+  --sidebar-accent-hover: #89b4fa;
+  --sidebar-success: #9ece6a;
+  --sidebar-warning: #e0af68;
+  --sidebar-error: #f7768e;
+}
